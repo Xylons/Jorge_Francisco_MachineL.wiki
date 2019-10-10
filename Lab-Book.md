@@ -1,7 +1,7 @@
 # Primera reunión 10/10/2019
->1- Compresión del enunciado de la práctica.<br/>
->2- Instalación de la aplicación "Sensores multiherramienta".
->3- Selección del sensores sobre los que se trabajará.
+* 1- Compresión del enunciado de la práctica.<br/>
+* 2- Instalación de la aplicación "Sensores multiherramienta".
+* 3- Selección del sensores sobre los que se trabajará.
 ##Compresión del enunciado de la práctica 
 >Se ha estudiado el enunciado y preguntado al profesor los puntos que no se entendían de esta.
 ##Instalación de la aplicación "Sensores multiherramienta"
