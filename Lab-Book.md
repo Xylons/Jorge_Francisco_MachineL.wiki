@@ -1,4 +1,4 @@
-# Primera reunión 10/10/2019
+![](https://image.winudf.com/v2/image/Y29tLndlcmVkLnNlbnNvcnNtdWx0aXRvb2xfc2NyZWVuXzFfMTUzOTA4Mzk2Ml8wOTA/screen-1.jpg?fakeurl=1&type=.jpg)# Primera reunión 10/10/2019
 >1- Compresión del enunciado de la práctica.<br/>
 >2- Instlación de la aplicación "Sensores multiherramienta"
 >3- Selección del sensor sobre el cual trabajar: Giroscopio.
