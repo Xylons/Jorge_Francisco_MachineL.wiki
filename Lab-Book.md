@@ -33,6 +33,10 @@
 
 >> Se quiere usar ese sensor para descubrir pautas de movimiento del usuario del teléfono móvil.
 
+ ## Comienzo de los parámetros de filtrado
+
+>> A parte de la discusión sobre las posibles columnas a utilizar en el trabajo, también se han definido el uso de dos días(miércoles) de datos, para evitar que la muestra sea demasiado grande. Ademas se ha empezado a hablar sobre la frecuencia de muestreo, siendo el ratio de una muestra por minuto la primera propuesta.
+
 ----
 
 ## Incidencias.
