@@ -7,23 +7,24 @@
 
 > Se ha estudiado el enunciado y preguntado al profesor los puntos que no se entendían de esta.
 
-> ## Instalación de la aplicación "Sensores multiherramienta".
+ ## Instalación de la aplicación "Sensores multiherramienta".
 
 > Se ha instalado la aplicación "Sensores multiherramienta" que muestra la información de los sensores del teléfono en tiempo real y representa los datos en una gráfica.
 
-> [--> Sensores multiherramienta en movimiento imagen 1](https://drive.google.com/file/d/1kBBnKHsH3vNknpqo7u4WVsShyAxn3jnz/view?usp=sharing)
+ [--> Sensores multiherramienta en movimiento imagen 1](https://drive.google.com/file/d/1kBBnKHsH3vNknpqo7u4WVsShyAxn3jnz/view?usp=sharing)
 
-> [--> Sensores multiherramienta en movimiento imagen 2](https://drive.google.com/file/d/113n_ZyIWCqclprGYxpQZrwUyZlujVodK/view?usp=sharing)
+ [--> Sensores multiherramienta en movimiento imagen 2](https://drive.google.com/file/d/113n_ZyIWCqclprGYxpQZrwUyZlujVodK/view?usp=sharing)
 
-> [--> Sensores multiherramienta en reposo imagen 1](https://drive.google.com/file/d/1Fk-ynNVR686a_gv9PkTKJ8mA4tbBpt-y/view?usp=sharing)
+ [--> Sensores multiherramienta en reposo imagen 1](https://drive.google.com/file/d/1Fk-ynNVR686a_gv9PkTKJ8mA4tbBpt-y/view?usp=sharing)
 
-> [--> Sensores multiherramienta en reposo imagen2](https://drive.google.com/file/d/1mfXvAx301YaD1doBFFZ6fF7RyubWCeId/view?usp=sharing)
+ [--> Sensores multiherramienta en reposo imagen2](https://drive.google.com/file/d/1mfXvAx301YaD1doBFFZ6fF7RyubWCeId/view?usp=sharing)
 
 >> Se han probado distintos sensores y observado los resultados de estos en la representación gráfica, comprendiendo y discutiendo los resultados obtenidos.
 
->> ## Selección del sensor sobre el que se trabajará 
+ ## Selección del sensor sobre el que se trabajará 
 
->> > En un primer momentos se ha decido trabajar con dos tipos de sensores **Giroscopio** y **Barómetreo**.
+ > En un primer momentos se ha decido trabajar con dos tipos de sensores **Giroscopio** y **Barómetreo**.
+
 ### Selección del sensor Giroscopio.
 
 >> Se quiere usar ese sensor para intentar descubrir patrones de uso del teléfono móvil.
