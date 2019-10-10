@@ -7,7 +7,7 @@
 
 > Se ha estudiado el enunciado y preguntado al profesor los puntos que no se entendían de esta.
 
-## Instalación de la aplicación "Sensores multiherramienta".
+> ## Instalación de la aplicación "Sensores multiherramienta".
 
 > Se ha instalado la aplicación "Sensores multiherramienta" que muestra la información de los sensores del teléfono en tiempo real y representa los datos en una gráfica.
 
