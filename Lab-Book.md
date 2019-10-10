@@ -23,7 +23,7 @@
 
  ## Selección del sensor sobre el que se trabajará 
 
- > En un primer momentos se ha decido trabajar con dos tipos de sensores **Giroscopio** y **Barómetreo**.
+ > Se ha decido trabajar con dos tipos de sensores **Giroscopio** y **Barómetreo**.
 
 ### Selección del sensor Giroscopio.
 
