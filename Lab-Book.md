@@ -19,6 +19,10 @@
 
  [--> Sensores multiherramienta en reposo imagen2](https://drive.google.com/file/d/1mfXvAx301YaD1doBFFZ6fF7RyubWCeId/view?usp=sharing)
 
+ [--> Sensores multiherramienta en Coche imagen1](https://drive.google.com/file/d/1KpHv4pc7lMNvyDNeA0cn2U-xSDCQxYjS/view?usp=sharing)
+
+ [--> Sensores multiherramienta en Coche imagen2](https://drive.google.com/file/d/1D1gDyLcCX1B19UVj-WR-HRfcl8XYryC5/view?usp=sharing)
+
 >> Se han probado distintos sensores y observado los resultados de estos en la representación gráfica, comprendiendo y discutiendo los resultados obtenidos.
 
  ## Selección del sensor sobre el que se trabajará 
