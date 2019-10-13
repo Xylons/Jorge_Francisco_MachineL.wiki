@@ -49,7 +49,7 @@
 
 # Trabajo en remoto 13/10/2019
 
-> Se ha comenzado a testear el filtrado de los dos primeros miércoles del dataset (04/05/16 y 11/05/16), y se han hecho pruebas para visualizar los resultados de distintos parámetros.
+> Se ha comenzado a testear el filtrado de los dos primeros miércoles del dataset (04/05/16 y 11/05/16), y se han hecho pruebas para visualizar los resultados de distintos parámetros. En estas pruebas todavía no se ha realizado un filtrado del numero de muestras por tiempo y se conservan los datos originales.
 
 [--> Sensores de orientación 3PCA-K-Means](https://drive.google.com/open?id=1yVdZQbraD6_8SP0Q-r9hMHQTspLhJk5_)
 
