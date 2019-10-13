@@ -47,4 +47,18 @@
 
 > En un primer momento se quiso trabajar únicamente con los datos del sensor **Barómetro**, pero tras hablar con el profesor creemos que es posible que los datos de la tabla sean un único nodo.
 
+# Trabajo en remoto 13/10/2019
+
+> Se ha comenzado a testear el filtrado de los dos primeros miércoles del dataset (04/05/16 y 11/05/16), y se han hecho pruebas para visualizar los resultados de distintos parámetros.
+
+[--> Sensores de orientación 3PCA-K-Means](https://drive.google.com/open?id=1yVdZQbraD6_8SP0Q-r9hMHQTspLhJk5_)
+
+[--> Sensores de presión 3PCA-K-Means](https://drive.google.com/open?id=1mw6LR2jV6Cbv1MY4-M2ISJgeW0F781ad)
+
+[--> Sensores de giroscopio MEANS 3PCA-K-Means](https://drive.google.com/open?id=1apUPmETOaO7YnQ5xKQaosPf8ZU5A1jjV)
+
+[--> Sensores de aceleración lineal MEANS 3PCA-K-Means](https://drive.google.com/open?id=13UyoSlqHXQUNFhz4PmXIwELZCVddaDdc)
+
+[--> Sensores de aceleración MEANS 3PCA-K-Means](https://drive.google.com/open?id=1ZNeBlsxPFStDETmwoeLFjh5ba3DCzVuw)
+
 
