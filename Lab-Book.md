@@ -61,4 +61,8 @@
 
 [--> Sensores de aceleración MEANS 3PCA-K-Means](https://drive.google.com/open?id=1ZNeBlsxPFStDETmwoeLFjh5ba3DCzVuw)
 
+# Reunión 14/10/2019
+
+>Se han observado las imágenes del 13/10/2019, tras una deliberación se ha decidido usar los sensores de **Orientación** y **Presión**, ya que creemos que esos sensores proporcionan una informacion más "entendible" que las no seleccionadas, esta decisión no imposibilita que en un futuro se cambien los sensores seleccionados o se seleccionen sensores desechados.
+
 
