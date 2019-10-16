@@ -65,4 +65,14 @@
 
 >Se han observado las imágenes del 13/10/2019, tras una deliberación se ha decidido usar los sensores de **Orientación** y **Presión**, ya que creemos que esos sensores proporcionan una informacion más "entendible" que las no seleccionadas, esta decisión no imposibilita que en un futuro se cambien los sensores seleccionados o se seleccionen sensores desechados.
 
+# Trabajo en remoto 16/10/2019
 
+>Hemos empezado a realizar pruebas para determinar el numero de clusters que vamos a determinar, para ello, hemos realizado una análisis de distorsión y silhouette, así como la ejecución del algoritmo jerárquico. En los resultados podemos ver cómo una 'k' de 7 o 10, tienen el mejor balance.
+
+[--> Sensor de orientación MEAN Distorsión](https://drive.google.com/open?id=1PSrTMEDPzDLC7midcXiVlogJFd7O_xKr)
+
+[--> Sensor de orientación MEAN Silhouette](https://drive.google.com/open?id=13CvcA4_mCQpsUjZRIfU2lutzrc5kKSSM)
+
+[--> Sensor de orientación MEAN Algoritmo Jerárquico](https://drive.google.com/open?id=17aNF4q9u9_uJOvd2s6tpS-gM3cTVUnZn)
+
+[--> Sensor de orientación MEAN Gráfica 2D Jerárquico](https://drive.google.com/open?id=1HgMevpZ8_6_6HEKFpOVzRVA-ZVtjoFQJ)
