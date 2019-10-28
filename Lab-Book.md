@@ -76,3 +76,7 @@
 [--> Sensor de orientación MEAN Algoritmo Jerárquico](https://drive.google.com/open?id=17aNF4q9u9_uJOvd2s6tpS-gM3cTVUnZn)
 
 [--> Sensor de orientación MEAN Gráfica 2D Jerárquico](https://drive.google.com/open?id=1HgMevpZ8_6_6HEKFpOVzRVA-ZVtjoFQJ)
+
+# Trabajo en remoto 28/10/2019
+
+
