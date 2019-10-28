@@ -79,4 +79,7 @@
 
 # Trabajo en remoto 28/10/2019
 
+>Unificar la visión sobre la gráfica e identificar posibles nodos.
+
+[--> Nodos indentificados](https://drive.google.com/file/d/1JzQt-GOVg0lxTsM2uKEYauOM7MxIiZXA/view?usp=sharing)
 
