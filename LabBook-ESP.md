@@ -82,3 +82,7 @@
 >Unificar la visión sobre la gráfica e identificar posibles nodos.
 
 [--> Nodos identificados](https://drive.google.com/file/d/1JzQt-GOVg0lxTsM2uKEYauOM7MxIiZXA/view?usp=sharing)
+
+# 31/10/2019
+
+> Por decisón consensuada, se ha decidido elimnar del data set los datos correspondientes al ***Azimuth*** ya que estos datos proporcionban a las gráficas una gran cantidad de ruido.
