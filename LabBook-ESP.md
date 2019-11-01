@@ -99,4 +99,15 @@ Al asignar k=11 tenemos como salida la siguiente gráfica.
 [Gráfica k-means con k=11](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
 Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
 
-
+[Grafica K-Means con los datos sin normalizar.](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an) Esta grafica nos ayuda a identificar los centroides a simple vista con su Label. De esta manera podemos saber que cluster podemos separar para un análisis por separado. Resultados de este clustering: 
+               
+    [90.46121485  7.16307386]                label: 0 number of ocurrences: 134
+    [-15.48845981  -6.61522863]              label: 1 number of ocurrences: 131
+    [-1.76041326e+02 -1.31906732e-01]        label: 2 number of ocurrences: 303
+    [178.47963658   2.86184394]              label: 3 number of ocurrences: 251
+    [ 3.29850709 -2.59020828]                label: 4 number of ocurrences: 398
+    [169.07920898 -80.04605204]              label: 5 number of ocurrences: 33
+    [-0.52997405 -1.33862357]                label: 6 number of ocurrences: 698
+    [-171.85684059   45.31920777]            label: 7 number of ocurrences: 31
+    [-69.84247124  -1.07107621]              label: 8 number of ocurrences: 47
+    [  7.88620724 -45.94611474]              label: 9 number of ocurrences: 38
