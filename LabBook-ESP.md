@@ -102,7 +102,7 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 
 >Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
 
-[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/open?id=1jaD50EGeyVzXcY2lXFepkyOm2jpaa7nm)
+[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/open?id=1sK7ihniQjrqMBlh-gnZv-YGEB3-zvPPy)
 
 > Al asignar k=11 tenemos como salida la siguiente gráfica.
 
