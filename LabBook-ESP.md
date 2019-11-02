@@ -130,7 +130,7 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 
 > Hemos unificado los nodos 1, 4 y 6 ya que creemos que pertenecen al mismo grupo.
 
-[--> Nodo 0] (https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
+[--> Nodo 0](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
 
 [--> Nodos 1, 4 y 6](
 https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%201.png)
