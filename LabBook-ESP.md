@@ -96,9 +96,9 @@ Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la si
 
 >Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
 
-Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
+>Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
 
-Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
+>Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
 
 [--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
 
