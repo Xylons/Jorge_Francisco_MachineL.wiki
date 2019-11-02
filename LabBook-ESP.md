@@ -132,19 +132,37 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 
 [--> Nodo 0](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
 
+> El usuario puede estar haciendo una foto, una vídeo llamada ...
+
 [--> Nodos 1, 4 y 6](
 https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%201.png)
 
+> El usuario puede tener el dispositivo en reposo.
+
 [--> Nodo 2](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%202.png)
+
+> El usuario tiene el dispositivo boca abajo, puede que en modo no molestar.
 
 [--> Nodo 3](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%203.png)
 
+> El usuario tiene el dispositivo boca arriba.
+
 [--> Nodo 5](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%205.png)
+
+> El usuario puede estar mirando el dispositivo de una forma normal en vertical.
 
 [--> Nodo 7](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%207.png)
 
+> El usuario puede estar mirando su dispositivo en vertical, en la cama o recostado en una silla.
+
 [--> Nodo 8](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%208.png)
+
+> El usuario puede estar mirando su dispositivo en horizontal, en la cama o recostado en una silla.
 
 [--> Nodo 9](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%209.png)
 
+> El usuario puede estar mirando su vertical por debajo de la cabeza.
+
 [--> Nodo 10](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%2010.png)
+
+> El usuario puede estar mirando su dispositivo en vertical, en la cama o recostado en una silla.
