@@ -124,3 +124,4 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
     [-171.85684059   45.31920777]            label: 7 number of ocurrences: 31
     [-69.84247124  -1.07107621]              label: 8 number of ocurrences: 47
     [  7.88620724 -45.94611474]              label: 9 number of ocurrences: 38
+    [-21.2685327   60.98562532]              label: 10 number of ocurrences: 11
