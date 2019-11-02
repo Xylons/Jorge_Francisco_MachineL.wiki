@@ -91,7 +91,9 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 [--> Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
 
 [--> Detalle ampliado de las gráficas](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la siguiente gráfica.
+
+>Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la siguiente gráfica.
+
 [--> Gráfica de grupos con k=6](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
 
 >Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
