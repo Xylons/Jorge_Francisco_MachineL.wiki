@@ -88,13 +88,13 @@
 > Por decisón consensuada, se ha decidido elimnar del data set los datos correspondientes al ***Azimuth*** ya que estos datos proporcionban a las gráficas una gran cantidad de ruido.
 Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el tamaño de k, decidimos elegir el valor 6 ya que parece el más optimo.
 
-[--> Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+[--> Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/open?id=1jQumOPtkowEov7oNd__u-Qgm-yGMK3cY)
 
-[--> Detalle ampliado de las gráficas](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+[--> Detalle ampliado de las gráficas](https://drive.google.com/open?id=1jaD50EGeyVzXcY2lXFepkyOm2jpaa7nm)
 
 >Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la siguiente gráfica.
 
-[--> Gráfica de grupos con k=6](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+[--> Gráfica de grupos con k=6](https://drive.google.com/open?id=1Eq_dRwGoUo4RcNJskaa0W0uienlmPrHb)
 
 >Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
 
@@ -102,11 +102,11 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 
 >Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
 
-[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/open?id=1sK7ihniQjrqMBlh-gnZv-YGEB3-zvPPyy)
 
 > Al asignar k=11 tenemos como salida la siguiente gráfica.
 
-[--> Gráfica k-means con k=11](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+[--> Gráfica k-means con k=11](https://drive.google.com/open?id=1UOPGOo9ejMUzD3ewMs_2E-bGuoSzs-WM)
 
 > Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
 
