@@ -90,3 +90,46 @@
 
 [--> Nodes](https://drive.google.com/file/d/1JzQt-GOVg0lxTsM2uKEYauOM7MxIiZXA/view?usp=sharing)
 
+# 31/10/2019
+
+>  
+All the members of the group agreed, on deleting the ***Azimuth*** data in our dataset, because it causes too much noise in the graphic interpretation.
+By anlalyzing the Distortion and Silhuoutte values for helping us to find a good k-value, it seems that a k-value of 6 is the best. 
+
+[--> Screenshot of the Distortion and Silhuoutte Graphs](https://drive.google.com/open?id=1jQumOPtkowEov7oNd__u-Qgm-yGMK3cY)
+
+[--> Extended detail of the Graphs](https://drive.google.com/open?id=1jaD50EGeyVzXcY2lXFepkyOm2jpaa7nm)
+
+>By choosing a k-value of 6 in k-means we get the next graph.
+
+[--> Graph of clusters with k=6](https://drive.google.com/open?id=1Eq_dRwGoUo4RcNJskaa0W0uienlmPrHb)
+
+>According to our first hypothesis, the (0,0) position tell us that the mobile phone is resting on a horizontal surface (like a table), but if we focus on the center group (colored as pistachio green) is grouping  too many roll values, so that does not fit to the reality, it happens the same with the other groups, they are grouping values in too large areas that can have different interpretations. 
+
+>Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
+
+>Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
+
+[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/open?id=1sK7ihniQjrqMBlh-gnZv-YGEB3-zvPPy)
+
+> Al asignar k=11 tenemos como salida la siguiente gráfica.
+
+[--> Gráfica k-means con k=11](https://drive.google.com/open?id=1UOPGOo9ejMUzD3ewMs_2E-bGuoSzs-WM)
+
+> Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
+
+[--> Grafica K-Means con los datos sin normalizar.](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an)
+ 
+> Esta grafica nos ayuda a identificar los centroides a simple vista con su Label. De esta manera podemos saber que cluster podemos separar para un análisis por separado. Resultados de este clustering: 
+               
+    [90.46121485  7.16307386]                label: 0 number of ocurrences: 134
+    [-15.48845981  -6.61522863]              label: 1 number of ocurrences: 131
+    [-1.76041326e+02 -1.31906732e-01]        label: 2 number of ocurrences: 303
+    [178.47963658   2.86184394]              label: 3 number of ocurrences: 251
+    [ 3.29850709 -2.59020828]                label: 4 number of ocurrences: 398
+    [169.07920898 -80.04605204]              label: 5 number of ocurrences: 33
+    [-0.52997405 -1.33862357]                label: 6 number of ocurrences: 698
+    [-171.85684059   45.31920777]            label: 7 number of ocurrences: 31
+    [-69.84247124  -1.07107621]              label: 8 number of ocurrences: 47
+    [  7.88620724 -45.94611474]              label: 9 number of ocurrences: 38
+    [-21.2685327   60.98562532]              label: 10 number of ocurrences: 11
