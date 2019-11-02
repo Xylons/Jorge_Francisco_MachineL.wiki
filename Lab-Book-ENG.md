@@ -28,13 +28,13 @@
 
  ## Select which sensors will be used
 
- > We have decided to work with the sensors **Giroscopio** y **Barómetreo**.
+ > We have decided to work with the sensors **Gyroscope** y **Barometer**.
 
-### Sensor Giroscopio.
+### Gyroscope Sensor.
 
 >> We want to discover behavior patterns.
 
-### Sensor Barómetro.
+### Barometer Sensor.
 
 >> We want to discover movement patterns.
 
@@ -66,7 +66,7 @@
 
 # Meeting 14/10/2019
 
-> We have observed the images of the 13/10/2019, after an argument We have decided to use the sensors **Orientación** y **Presión**, because these sensors give more understandable information.
+> We have observed the images of the 13/10/2019, after an argument We have decided to use the sensors **Orientation** and **Preassure**, because these sensors give more understandable information.
 > We believe that in the future the sensors may change.
 
 # Remote work 16/10/2019
@@ -102,25 +102,23 @@ By anlalyzing the Distortion and Silhuoutte values for helping us to find a good
 
 >By choosing a k-value of 6 in k-means we get the next graph.
 
-[--> Graph of clusters with k=6](https://drive.google.com/open?id=1Eq_dRwGoUo4RcNJskaa0W0uienlmPrHb)
+[--> Graph of clusters with k-means and k-value=6](https://drive.google.com/open?id=1Eq_dRwGoUo4RcNJskaa0W0uienlmPrHb)
 
 >According to our first hypothesis, the (0,0) position tell us that the mobile phone is resting on a horizontal surface (like a table), but if we focus on the center group (colored as pistachio green) is grouping  too many roll values, so that does not fit to the reality, it happens the same with the other groups, they are grouping values in too large areas that can have different interpretations. 
 
->Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
+>As we can see k-value=6 is not enough to group with precision.
 
->Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
+>Watching by a second time the Distortion and Silhuoutte Graphs, we saw that we can see another valid value in k-value=11.
 
-[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/open?id=1sK7ihniQjrqMBlh-gnZv-YGEB3-zvPPy)
+[--> Extended detail of the Graphs](https://drive.google.com/open?id=1sK7ihniQjrqMBlh-gnZv-YGEB3-zvPPy)
 
-> Al asignar k=11 tenemos como salida la siguiente gráfica.
+> So we decided to assign k-value=11 to check the output. 
 
-[--> Gráfica k-means con k=11](https://drive.google.com/open?id=1UOPGOo9ejMUzD3ewMs_2E-bGuoSzs-WM)
+[-->  Graph of clusters with k-means and k-value=11](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an)
 
-> Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
-
-[--> Grafica K-Means con los datos sin normalizar.](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an)
+> In this case, the groups seem to have been improved, except for the middle part in which we have too many centroids, but we can see those as part of the same group. The only group that doesn't seem to be accurate is the darkest group on the right side. 
  
-> Esta grafica nos ayuda a identificar los centroides a simple vista con su Label. De esta manera podemos saber que cluster podemos separar para un análisis por separado. Resultados de este clustering: 
+> In this graph, we can identify the centroids to the naked eye with his label. That way we can analyze each cluster individually. The results of the clustering: 
                
     [90.46121485  7.16307386]                label: 0 number of ocurrences: 134
     [-15.48845981  -6.61522863]              label: 1 number of ocurrences: 131
