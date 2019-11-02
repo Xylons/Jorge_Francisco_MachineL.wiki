@@ -87,19 +87,30 @@
 
 > Por decisón consensuada, se ha decidido elimnar del data set los datos correspondientes al ***Azimuth*** ya que estos datos proporcionban a las gráficas una gran cantidad de ruido.
 Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el tamaño de k, decidimos elegir el valor 6 ya que parece el más optimo.
-[Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-[Detalle ampliado de las gráficas](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la siguiente gráfica.
-[Gráfica de grupos con k=6](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
-Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
-Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
-[Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-Al asignar k=11 tenemos como salida la siguiente gráfica.
-[Gráfica k-means con k=11](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
-Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
 
-[Grafica K-Means con los datos sin normalizar.](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an) Esta grafica nos ayuda a identificar los centroides a simple vista con su Label. De esta manera podemos saber que cluster podemos separar para un análisis por separado. Resultados de este clustering: 
+[--> Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+
+[--> Detalle ampliado de las gráficas](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+Asignando el tamaño 6 a el valor de k para el algoritmo k-means obtenemos la siguiente gráfica.
+[--> Gráfica de grupos con k=6](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+
+>Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
+
+Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
+
+Observando de nuevo la gráfica de Distorsión y Silhouette, se ha visto que hay un valor que nos podría servir en k=11
+
+[--> Ampliación 2 de la Gráfica de Distosión y Silhouette](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+
+> Al asignar k=11 tenemos como salida la siguiente gráfica.
+
+[--> Gráfica k-means con k=11](https://drive.google.com/drive/folders/1oJnEnMqbLqf51O9i5qgw5AHi2e8xjs7z)
+
+> Aquí podemos ver que ha mejorado la agrupación con respecto a la anterior, pese a que ha encontrado demasiados centroides en la parte central que formarían parte del mismo grupo, el único grupo que sigue siendo demasiado grande es el que aparece de color oscuro en la imagen. 
+
+[--> Grafica K-Means con los datos sin normalizar.](https://drive.google.com/open?id=1B25SWB9PIcnS3ZeeFjoSgWIGvSKOb6an)
+ 
+> Esta grafica nos ayuda a identificar los centroides a simple vista con su Label. De esta manera podemos saber que cluster podemos separar para un análisis por separado. Resultados de este clustering: 
                
     [90.46121485  7.16307386]                label: 0 number of ocurrences: 134
     [-15.48845981  -6.61522863]              label: 1 number of ocurrences: 131
