@@ -85,7 +85,7 @@
 
 # 31/10/2019
 
-> Por decisón consensuada, se ha decidido elimnar del data set los datos correspondientes al ***Azimuth*** ya que estos datos proporcionban a las gráficas una gran cantidad de ruido.
+> Por decisión consensuada, se ha decidido eliminar del data set los datos correspondientes al ***Azimuth*** ya que estos datos proporcionaban a las gráficas una gran cantidad de ruido.
 Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el tamaño de k, decidimos elegir el valor 6 ya que parece el más optimo.
 
 [--> Imagen de Gráfica de Distorsión y Silhouette](https://drive.google.com/open?id=1jQumOPtkowEov7oNd__u-Qgm-yGMK3cY)
@@ -96,7 +96,7 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
 
 [--> Gráfica de grupos con k=6](https://drive.google.com/open?id=1Eq_dRwGoUo4RcNJskaa0W0uienlmPrHb)
 
->Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de roll por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
+>Según nuestra hipótesis inicial la posición (0,0) indica que el móvil esta reposando en alguna superficie de manera horizontal, pero el grupo central (en color verde pistacho) nos está agrupando demasiados valores de ***roll*** por lo que no se ajusta con la realidad, esto mismo ocurre con los otros grupos, están agrupando valores muy alejados y que podrían tener distintas interpretaciones.
 
 >Por lo que se ve k=6 no es suficiente para agrupar con precisión. 
 
@@ -125,3 +125,26 @@ Analizando los valores de Distorsión y Silhouette, para ayudarnos a decidir el 
     [-69.84247124  -1.07107621]              label: 8 number of ocurrences: 47
     [  7.88620724 -45.94611474]              label: 9 number of ocurrences: 38
     [-21.2685327   60.98562532]              label: 10 number of ocurrences: 11
+
+# Interpretación de datos 2/11/2019
+
+> Hemos unificado los nodos 1, 4 y 6 ya que creemos que pertenecen al mismo grupo.
+
+[--> Nodo 0] (https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
+
+[--> Nodos 1, 4 y 6](
+https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%201.png)
+
+[--> Nodo 2](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%202.png)
+
+[--> Nodo 3](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%203.png)
+
+[--> Nodo 5](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%205.png)
+
+[--> Nodo 7](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%207.png)
+
+[--> Nodo 8](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%208.png)
+
+[--> Nodo 9](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%209.png)
+
+[--> Nodo 10](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%2010.png)
