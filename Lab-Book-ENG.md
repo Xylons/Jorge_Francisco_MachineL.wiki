@@ -9,7 +9,7 @@
 
  ## Install the APK "Sensores multiherramienta".
 
-> We have install the APK "Sensores multiherramienta" which shows the information of the phone's sensors in real time and represents the data in a graph.
+> We have installed the APK "Sensores multiherramienta" which shows the information of the phone's sensors in real-time and represents the data in a graph.
 
  [--> "Sensores multiherramienta" APK moving imagen 1](https://drive.google.com/file/d/1kBBnKHsH3vNknpqo7u4WVsShyAxn3jnz/view?usp=sharing)
 
@@ -38,7 +38,7 @@
 
 >> We want to discover movement patterns.
 
- ## Start of the flitering params
+ ## Start of the filtering params
 
 >> We have defined the use of two Wednesdays, to prevent the sample from being too large.
 >> We have begun to talk about the sampling frequency, the ratio of one sample per minute being the first proposal.
@@ -47,11 +47,11 @@
 
 ## Incidence.
 
-> At first, we wanted to work only with the sensor data **Barometer**, but after talking with the teacher we believe that it is possible that the data in the table are a single node.
+> At first, we wanted to work only with the sensor data **Barometer**, but after talking with the teacher we believe that the data in the table may be a single node.
 
 # Remote work 13/10/2019
 
-> The filtering of the first two Wednesday of the dataset has begun (04/05/16 y 11/05/16), and we have displyed the results of different parameters.
+> The filtering of the first two Wednesday of the dataset has begun (04/05/16 y 11/05/16), and we have displayed the results of different parameters.
 > In these tests, the number of samples per time has not yet been filtered and the original data is maintained.
 
 [--> Orientation sensor 3PCA-K-Means](https://drive.google.com/open?id=1yVdZQbraD6_8SP0Q-r9hMHQTspLhJk5_)
@@ -66,7 +66,7 @@
 
 # Meeting 14/10/2019
 
-> We have observed the images of the 13/10/2019, after an argument We have decided to use the sensors **Orientation** and **Preassure**, because these sensors give more understandable information.
+> We have observed the images of the 13/10/2019, after an argument We have decided to use the sensors **Orientation** and **Pressure**, because these sensors give more understandable information.
 > We believe that in the future the sensors may change.
 
 # Remote work 16/10/2019
@@ -94,7 +94,7 @@
 
 >  
 All the members of the group agreed, on deleting the ***Azimuth*** data in our dataset, because it causes too much noise in the graphic interpretation.
-By anlalyzing the Distortion and Silhuoutte values for helping us to find a good k-value, it seems that a k-value of 6 is the best. 
+By analyzing the Distortion and Silhuoutte values for helping us to find a good k-value, it seems that a k-value of 6 is the best. 
 
 [--> Screenshot of the Distortion and Silhuoutte Graphs](https://drive.google.com/open?id=1jQumOPtkowEov7oNd__u-Qgm-yGMK3cY)
 
@@ -106,7 +106,7 @@ By anlalyzing the Distortion and Silhuoutte values for helping us to find a good
 
 >According to our first hypothesis, the (0,0) position tell us that the mobile phone is resting on a horizontal surface (like a table), but if we focus on the center group (colored as pistachio green) is grouping  too many roll values, so that does not fit to the reality, it happens the same with the other groups, they are grouping values in too large areas that can have different interpretations. 
 
->As we can see k-value=6 is not enough to group with precision.
+>As we can seek-value=6 is not enough to group with precision.
 
 >Watching by a second time the Distortion and Silhuoutte Graphs, we saw that we can see another valid value in k-value=11.
 
@@ -131,3 +131,28 @@ By anlalyzing the Distortion and Silhuoutte values for helping us to find a good
     [-69.84247124  -1.07107621]              label: 8 number of ocurrences: 47
     [  7.88620724 -45.94611474]              label: 9 number of ocurrences: 38
     [-21.2685327   60.98562532]              label: 10 number of ocurrences: 11
+
+# 02/11/2019
+
+Before deciding on the previous clustering results, we tried a couple more methods. Let's see if we could get better clustering results. First, we tried the hierarchical clustering method. We have used it before when we were trying to use 3 variables. After trial and error we decided on a cut, that left us with 11 clusters:
+
+![hierarchical 2D](/Screencaps/Hierarchical2D11clusters.png)
+![hierarchical Results](Screencaps/Hierarchical2D11clustersResults.png)
+
+We could see some improvement on the top right of the graph. But there were some strange clusters that we couldn't make any sense of, so we keep the K-means results.
+
+After the Hierarchical tests, we moved on to DBScan. In this case, we also tested the 3 variable variant of our study. Given the nature of DBScan to group by proximity, we hoped that it would adapt better to our data. After some fine-tuning of the DBScan parameters, we found eps=35, MinPts=7 and Manhattan distance as the metric, to be the best parameters. (Some of these tests were made without normalization, as we found it easier to visualize. Which is not the right way to do it). 
+
+![DBScan 3D](Screencaps/DBScan3D-35-7-Man.png)
+
+Some of the clusters were very promising, as they adapted to the Azimut value well, but there were plenty of clusters that didn't make much sense. Finally, we tried this method with the Pitch and Roll attributes, and we settle for eps=8, MinPts=7 and Manhattan distance as the metric.
+
+![DBScan 2D](Screencaps/DBScan2D-7-8-Man.png)
+
+We get some defined clusters with too much data getting left out as outliers. We won't be using this result for the final interpretation.
+
+Before we conclude with the final interpretation, we did a brief analysis of the outliers found in the data. For this test, we used the Outlier detection with Local Outlier Factor.
+
+![LOF analysis](Screencaps/Outliers_neig=20.png)
+
+We can see the bottom left value as a clear candidate for an error. The small cloud of circles on the bottom right and the big circles on the top right appear to be weird positions.
