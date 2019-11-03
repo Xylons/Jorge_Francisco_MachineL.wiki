@@ -156,3 +156,44 @@ Before we conclude with the final interpretation, we did a brief analysis of the
 ![LOF analysis](Screencaps/Outliers_neig=20.png)
 
 We can see the bottom left value as a clear candidate for an error. The small cloud of circles on the bottom right and the big circles on the top right appear to be weird positions.
+
+# Data Interpretation
+
+> We decided to unify the nodes 1,4 and 6 because we believe that they belong to the same group..
+
+[--> Node 0](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
+
+> The user can be making a facetime call, taking a picture or watching a video on landscape mode...
+
+[--> Nodes 1, 4 y 6](
+https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%201.png)
+
+> The user has the device charging or resting on a straight surface.
+
+[--> Node 2](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%202.png)
+
+> The user has the device resting on a straight surface, but facing down. This can be because the user has the phone on no disturb mode.
+
+[--> Node 3](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%203.png)
+
+> The user has the device resting on a straight surface, but facing upward.
+
+[--> Node 5](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%205.png)
+
+> The user is looking at the device as usual, vertically and parallels to his face..
+
+[--> Node 7](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%207.png)
+
+> The user could be watching the device in vertical mode lying on a sofa, or in a bed.
+
+[--> Node 8](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%208.png)
+
+> The user could be watching the device in horizontal mode lying on a sofa, or in a bed.
+
+[--> Node 9](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%209.png)
+
+> The user could be watching the device in vertical but it is holding the device with his hands under his shoulders.
+
+[--> Node 10](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%2010.png)
+
+> The user could be watching the device in vertical mode lying on a sofa, or in a bed.
