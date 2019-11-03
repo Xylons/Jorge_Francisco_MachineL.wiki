@@ -154,5 +154,6 @@ We get some defined clusters with too much data getting left out as outliers. We
 Before we conclude with the final interpretation, we did a brief analysis of the outliers found in the data. For this test, we used the Outlier detection with Local Outlier Factor.
 
 ![LOF analysis](Screencaps/Outliers_neig=20.png)
+[[Screencaps/Outliers_neig=20.png]]
 
 We can see the bottom left value as a clear candidate for an error. The small cloud of circles on the bottom right and the big circles on the top right appear to be weird positions.
