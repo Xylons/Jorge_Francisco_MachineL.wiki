@@ -136,24 +136,25 @@ By analyzing the Distortion and Silhuoutte values for helping us to find a good 
 
 Before deciding on the previous clustering results, we tried a couple more methods. Let's see if we could get better clustering results. First, we tried the hierarchical clustering method. We have used it before when we were trying to use 3 variables. After trial and error we decided on a cut, that left us with 11 clusters:
 
-![hierarchical 2D](/Screencaps/Hierarchical2D11clusters.png)
-![hierarchical Results](Screencaps/Hierarchical2D11clustersResults.png)
+[--> hierarchical 2D](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master//Screencaps/Hierarchical2D11clusters.png)
+
+[--> hierarchical Results](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Hierarchical2D11clustersResults.png)
 
 We could see some improvement on the top right of the graph. But there were some strange clusters that we couldn't make any sense of, so we keep the K-means results.
 
 After the Hierarchical tests, we moved on to DBScan. In this case, we also tested the 3 variable variant of our study. Given the nature of DBScan to group by proximity, we hoped that it would adapt better to our data. After some fine-tuning of the DBScan parameters, we found eps=35, MinPts=7 and Manhattan distance as the metric, to be the best parameters. (Some of these tests were made without normalization, as we found it easier to visualize. Which is not the right way to do it). 
 
-![DBScan 3D](Screencaps/DBScan3D-35-7-Man.png)
+[--> DBScan 3D](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/DBScan3D-35-7-Man.png)
 
 Some of the clusters were very promising, as they adapted to the Azimut value well, but there were plenty of clusters that didn't make much sense. Finally, we tried this method with the Pitch and Roll attributes, and we settle for eps=8, MinPts=7 and Manhattan distance as the metric.
 
-![DBScan 2D](Screencaps/DBScan2D-7-8-Man.png)
+[--> DBScan 2D](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/DBScan2D-7-8-Man.png)
 
 We get some defined clusters with too much data getting left out as outliers. We won't be using this result for the final interpretation.
 
 Before we conclude with the final interpretation, we did a brief analysis of the outliers found in the data. For this test, we used the Outlier detection with Local Outlier Factor.
 
-![LOF analysis](Screencaps/Outliers_neig=20.png)
+[--> LOF analysis](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Outliers_neig=20.png)
 
 We can see the bottom left value as a clear candidate for an error. The small cloud of circles on the bottom right and the big circles on the top right appear to be weird positions.
 
