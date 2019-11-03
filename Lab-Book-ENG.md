@@ -161,6 +161,7 @@ We can see the bottom left value as a clear candidate for an error. The small cl
 # Data Interpretation
 
 > We decided to unify the nodes 1,4 and 6 because we believe that they belong to the same group..
+Here we have a graphic interpretation of the mobile position and our thoughts of possible meaning.
 
 [--> Node 0](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/Screencaps/Label%200.png)
 
