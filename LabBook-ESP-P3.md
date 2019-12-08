@@ -5,10 +5,15 @@
 > Se ha implementado en Visual Studio los métodos de KNN definidos en el Google Colab [KNN - Classification - Iris DataSet.ipynb] (https://colab.research.google.com/drive/1_-fkYEDwrW_crdum8LRUs0p3uxFmeMko#scrollTo=Qw1rvr-v5dy5)
 > Se ha probado el correcto funcionamiento de los métodos implementados.
 ## Conclusión.
-> Basandose en la matriz de confusión el algoritmo siempre detecta que no está sucediendo un ataque, ya que el número de ataques es muy inferior al número de no ataques.
+> Basándose en la matriz de confusión el algoritmo siempre detecta que no está sucediendo un ataque, ya que el número de ataques es muy inferior al número de no ataques.
+> Tras comentarlo en clase, el profesor no ofreció varias opciones (Estas opciones se valorarán después de primera iteración en la fase de ***Improvement***).
+>> Tomar las muestras inmeditas superiores e inferiores de los ataques.
+>> Realizar clustering.
+>> Reducir el número de no ataques.
 # Trabajo en clase 21/11/2019
 > Se ha comprendido la representación de la gráfica de parametrización.
 ## Errores
 > En la gráfica de parametrización a cada integrante del grupo nos salían diversos resultados.
 > Solucionamos ese problema poniendo como parámetro ***Random_state=999*** en la función ***train_test_split***, así nos sale a todos los compañeros la misma gráfica.
-# Trabajo en remoto
+# Trabajo en remoto 08/12/2019
+> Se ha comenzado con la parte práctica de DT Spark, se han estudiado los ejemplos realizados en clase y se han seleccionado cuales se creen que pueden ser aplicados a la práctica.
