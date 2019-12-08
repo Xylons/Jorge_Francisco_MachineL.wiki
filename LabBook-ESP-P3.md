@@ -7,10 +7,8 @@
 ## Conclusión.
 > Basándose en la matriz de confusión el algoritmo siempre detecta que no está sucediendo un ataque, ya que el número de ataques es muy inferior al número de no ataques.
 > Tras comentarlo en clase, el profesor no ofreció varias opciones (Estas opciones se valorarán después de primera iteración en la fase de ***Improvement***).
->> Tomar las muestras inmeditas superiores e inferiores de los ataques.
-
->> Realizar clustering.
-
+>> Tomar las muestras inmeditas superiores e inferiores de los ataques.\n
+>> Realizar clustering.\n
 >> Reducir el número de no ataques.
 
 # Trabajo en clase 21/11/2019
