@@ -19,3 +19,4 @@
 > Solucionamos ese problema poniendo como parámetro ***random_state=999*** en la función ***train_test_split***, así nos sale a todos los compañeros la misma gráfica.
 # Trabajo en remoto 08/12/2019
 > Se ha comenzado con la parte práctica de DT Spark, se han estudiado los ejemplos realizados en clase y se han seleccionado cuales se creen que pueden ser aplicados a la práctica.
+> Se ha ejecutado el ramdom forest y se ha llegado a la conclusión de que carece de utilidad
