@@ -1,1 +1,14 @@
-fd
+# Primera reunión 14/11/2019
+* 1- Compresión del enunciado de la práctica.
+* 2- Instalación de las herramientas necesarias para la realización de la práctica.
+* 3- Descargar el material necesario para la realización de la práctica.
+> Se ha implementado en Visual Studio los métodos de KNN definidos en el Google Colab [KNN - Classification - Iris DataSet.ipynb] (https://colab.research.google.com/drive/1_-fkYEDwrW_crdum8LRUs0p3uxFmeMko#scrollTo=Qw1rvr-v5dy5)
+> Se ha probado el correcto funcionamiento de los métodos implementados.
+## Conclusión.
+> Basandose en la matriz de confusión el algoritmo siempre detecta que no está sucediendo un ataque, ya que el número de ataques es muy inferior al número de no ataques.
+# Trabajo en clase 21/11/2019
+> Se ha comprendido la representación de la gráfica de parametrización.
+## Errores
+> En la gráfica de parametrización a cada integrante del grupo nos salían diversos resultados.
+> Solucionamos ese problema poniendo como parámetro ***Random_state=999*** en la función ***train_test_split***, así nos sale a todos los compañeros la misma gráfica.
+# Trabajo en remoto
