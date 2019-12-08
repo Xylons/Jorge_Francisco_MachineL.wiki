@@ -2,7 +2,8 @@
 * 1- Compresión del enunciado de la práctica.
 * 2- Instalación de las herramientas necesarias para la realización de la práctica.
 * 3- Descargar el material necesario para la realización de la práctica.
-> Se ha implementado en Visual Studio los métodos de KNN definidos en el Google Colab [KNN - Classification - Iris DataSet.ipynb] (https://colab.research.google.com/drive/1_-fkYEDwrW_crdum8LRUs0p3uxFmeMko#scrollTo=Qw1rvr-v5dy5)
+> Se ha implementado en Visual Studio los métodos de KNN definidos en el Google Colab 
+[KNN - Classification - Iris DataSet.ipynb] (https://colab.research.google.com/drive/1_fkYEDwrW_crdum8LRUs0p3uxFmeMko#scrollTo=Qw1rvr-v5dy5)
 > Se ha probado el correcto funcionamiento de los métodos implementados.
 ## Conclusión.
 > Basándose en la matriz de confusión el algoritmo siempre detecta que no está sucediendo un ataque, ya que el número de ataques es muy inferior al número de no ataques.
