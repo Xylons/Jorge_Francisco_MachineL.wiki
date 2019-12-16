@@ -28,3 +28,4 @@
 > En un primer momento no se podía mostrar la matriz de confusión en el ***Spark***, para solucionar ese problema es necesario realizar un casteo a la tabla ***Ataques*** a double.
 # Trabajo en remoto 16/12/2019
 > Se han realizado las operaciones de ***KNN*** y ***Spark*** al .csv ya mejorado, se han discutido los resultados obtenidos en comparación al .csv sin mejorar.
+# Anexo BIGML
