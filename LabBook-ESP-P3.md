@@ -25,15 +25,15 @@
 >> 1- Reducir el número de muestras reduciendo el intervalo. <br>
 >> 2- Realizar clustering y coger los centroides como valores.
 ## Errores
-> En un primer momento no se podía mostrar la matriz de confusión en el ***Spark***, para solucionar ese problema es necesario realizar un casteo a la tabla ***Ataques*** a double.
-Una vez conseguida la matriz de confusión vimos que debido a que hay pocos ataques, al realizar la división entre train/test no había ningun ataque en test.
+> En un primer momento no se podía mostrar la matriz de confusión en el ***Spark***, para solucionar ese problema es necesario realizar un casteo a la tabla ***Ataques*** a double.<br>
+Una vez conseguida la matriz de confusión vimos que debido a que hay pocos ataques, al realizar la división entre train/test no había ningun ataque en test.<br>
 # Trabajo en remoto 16/12/2019
-> Se ha solucionado el problema de la división entre train/test con 0 ataques en test, diviendo el csv original en 2, uno para todos los ataques y otro sin ataques. Una vez tenemos los csv separados hacemos la división de 0'8 para train y 0'2 para test en cada dataset respectivamente y luego las unimos. De esta forma nos aseguramos de tener la misma cantidad de ataques respectivamente que en el original. 
+> Se ha solucionado el problema de la división entre train/test con 0 ataques en test, diviendo el csv original en 2, uno para todos los ataques y otro sin ataques. Una vez tenemos los csv separados hacemos la división de 0'8 para train y 0'2 para test en cada dataset respectivamente y luego las unimos. De esta forma nos aseguramos de tener la misma cantidad de ataques respectivamente que en el original. <br>
 > Se han realizado las operaciones de ***KNN*** y ***Spark*** al .csv ya mejorado, se han discutido los resultados obtenidos en comparación al .csv sin mejorar.
 # Anexo BIGML
-Debido a que se ha visto la herramienta en el curso de redes neuronales, y que no sabíamos que variables elegir, se ha subido el dataset a la web de BigMl. En un principio se ejecutó con todos los algoritmos para ver los resultados.
-Añadir foto 1
-En principio se usó el modo de ensembles para obtener el peso de variables.
-añadir foto 2
-El profesor nos indicó que OptiML daba buenos resultados, investigando un poco, hemos ejecutado OptiML y seleccionando un random forest que tenía el mejor resultado nos daba un peso de variables similar.
-añadir foto 3 
+Debido a que se ha visto la herramienta en el curso de redes neuronales, y que no sabíamos que variables elegir, se ha subido el dataset a la web de BigMl. En un principio se ejecutó con todos los algoritmos para ver los resultados.<br>
+Añadir foto 1<br>
+En principio se usó el modo de ensembles para obtener el peso de variables.<br>
+añadir foto 2<br>
+El profesor nos indicó que OptiML daba buenos resultados, investigando un poco, hemos ejecutado OptiML y seleccionando un random forest que tenía el mejor resultado nos daba un peso de variables similar.<br>
+añadir foto 3 <br>
