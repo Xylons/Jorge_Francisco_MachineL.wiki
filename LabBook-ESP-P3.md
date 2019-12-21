@@ -32,8 +32,8 @@ Una vez conseguida la matriz de confusión vimos que debido a que hay pocos ataq
 > Se han realizado las operaciones de ***KNN*** y ***Spark*** al .csv ya mejorado, se han discutido los resultados obtenidos en comparación al .csv sin mejorar.
 # Anexo BIGML
 Debido a que se ha visto la herramienta en el curso de redes neuronales, y que no sabíamos que variables elegir, se ha subido el dataset a la web de BigMl. En un principio se ejecutó con todos los algoritmos para ver los resultados.<br>
-Añadir foto 1<br>
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml1.png?raw=true)<br>
 En principio se usó el modo de ensembles para obtener el peso de variables.<br>
-añadir foto 2<br>
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml2.png)<br>
 El profesor nos indicó que OptiML daba buenos resultados, investigando un poco, hemos ejecutado OptiML y seleccionando un random forest que tenía el mejor resultado nos daba un peso de variables similar.<br>
-añadir foto 3 <br>
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml3.png)<br>
