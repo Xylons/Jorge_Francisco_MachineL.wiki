@@ -39,10 +39,10 @@ Por último se ha probado a modifica el valor de impurity cambiando de “Gini�
 
 En resumen el mejor resultado que se ha conseguido en Spark ha sido para D8:
 profundidad= 15, minInstancesPerNode= 20 e impurity =Gini
-https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/D8SparkComparison.png
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/D8SparkComparison.png)
 Para C1K=
 profundidad= 15, minInstancesPerNode= 20 e impurity =Gini
-https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/C1KSparkComparison.png
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/C1KSparkComparison.png)
 Para el dataset original no se ha visto ninguna mejora.
 
 # Anexo BIGML
