@@ -30,6 +30,19 @@ Una vez conseguida la matriz de confusión vimos que debido a que hay pocos ataq
 # Trabajo en remoto 16/12/2019
 > Se ha solucionado el problema de la división entre train/test con 0 ataques en test, diviendo el csv original en 2, uno para todos los ataques y otro sin ataques. Una vez tenemos los csv separados hacemos la división de 0'8 para train y 0'2 para test en cada dataset respectivamente y luego las unimos. De esta forma nos aseguramos de tener la misma cantidad de ataques respectivamente que en el original. <br>
 > Se han realizado las operaciones de ***KNN*** y ***Spark*** al .csv ya mejorado, se han discutido los resultados obtenidos en comparación al .csv sin mejorar.
+# Mejora de Spark 20/12/2019
+> Se ha probado los valores del decision tree a modificar el parámetro maxDepth entre valores de 2 a 30. Adjuntamos capturas:
+Comparando los valores que nos ha dado al analizar el dataset D8, el que mejor resultado nos ha dado es maxDepth 10, al usar valores inferiores inferiores o superiores se emperoaba el resultado.
+En el dataset C1K se han hecho las mismas pruebas, y la que mejor resultado nos ofrece es maxDepth 15, si se introducía un maxDepth interior se empeoraban los resultados, con resultados superiores a 15 se mantenían los mismos resultados.
+Al modificar el valor de minInstancesPerNode empeoraba los resultados en los dos dataset, tanto si se ampliaba como si se reducía, por lo que se ha mantenido el valor 20.
+Por último se ha probado a modifica el valor de impurity cambiando de “Gini” a “entropy”,pero con “Gini” todos los resultados han sido mejores.
+
+En resumen el mejor resultado que se ha conseguido en Spark ha sido para D8:
+profundidad= 15, minInstancesPerNode= 20 e impurity =Gini
+Para C1K=
+profundidad= 15, minInstancesPerNode= 20 e impurity =Gini
+Para el dataset original no se ha visto ninguna mejora.
+
 # Anexo BIGML
 Debido a que se ha visto la herramienta en el curso de redes neuronales, y que no sabíamos que variables elegir, se ha subido el dataset a la web de BigMl. En un principio se ejecutó con todos los algoritmos para ver los resultados.<br>
 ![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml1.png?raw=true)<br>
