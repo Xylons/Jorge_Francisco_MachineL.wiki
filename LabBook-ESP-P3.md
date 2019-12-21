@@ -36,4 +36,4 @@ Debido a que se ha visto la herramienta en el curso de redes neuronales, y que n
 En principio se usó el modo de ensembles para obtener el peso de variables.<br>
 ![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml2.png)<br>
 El profesor nos indicó que OptiML daba buenos resultados, investigando un poco, hemos ejecutado OptiML y seleccionando un random forest que tenía el mejor resultado nos daba un peso de variables similar.<br>
-![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bigml3.png)<br>
+![](https://github.com/Xylons/Jorge_Francisco_MachineL/blob/master/ScreencapsP2/Spark/bligml3.png)<br>
